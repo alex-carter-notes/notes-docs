@@ -2,6 +2,7 @@
 
 Short notes and practical guides.
 
+- [Casinos With Live Dealers: How to Read the Studio Behind the Table](casinos-with-live-dealers-how-to-read-the-studio-behind-the-table.md) — Many casinos with live dealers share the same studio suppliers. See what the studio controls, what the casino controls and what to compare first.
 - [How to Read a Casino Welcome Package: Wagering Maths With a Worked Example](how-to-read-a-casino-welcome-package-wagering-maths-with-a-worked-exam.md) — Match percentages are the headline; wagering, bet caps and game weights are the substance. A worked example using one offshore package's published terms.
 - [Hands Per Hour at a Live Blackjack Table: Pace, Cost Per Hour and Why Speed Matters](hands-per-hour-at-a-live-blackjack-table-pace-cost-per-hour-and-why-sp.md) — How many hands a live blackjack table deals each hour decides what an evening costs. See the formula, worked examples and a way to time the pace yourself.
 - [Blackjack Across Canada: How Rules and Options for Players Differ by Province](blackjack-across-canada-how-rules-and-options-for-players-differ-by-pr.md) — Ontario, Quebec, Alberta, British Columbia and the rest: how provincial rules shape where you can play blackjack for real money and what to check first.
