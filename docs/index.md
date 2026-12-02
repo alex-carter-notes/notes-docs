@@ -2,6 +2,7 @@
 
 Short notes and practical guides.
 
+- [Les side bets du black jack : assurance, 21+3, Perfect Pairs et leur coût réel](les-side-bets-du-black-jack-assurance-21-3-perfect-pairs-et-leur-cout.md) — Assurance, 21+3, Perfect Pairs : comment fonctionnent les paris annexes du black jack, ce qu'ils paient et pourquoi leur coût dépasse celui du jeu de base.
 - [Licence ANJ ou licence étrangère : ce que cela change pour un joueur de blackjack](licence-anj-ou-licence-etrangere-ce-que-cela-change-pour-un-joueur-de.md) — Ce que l'ANJ autorise en France, ce que vaut une licence étrangère et comment vérifier un site avant de déposer de l'argent réel pour jouer.
 - [Variance et bankroll au blackjack : combien de mises prévoir pour une session](variance-et-bankroll-au-blackjack-combien-de-mises-prevoir-pour-une-se.md) — Écart-type, espérance de perte et marge de sécurité : une méthode chiffrée pour dimensionner un budget de blackjack sans compter sur un résultat qui n'existe pas.
 - [Casinos With Live Dealers: How to Read the Studio Behind the Table](casinos-with-live-dealers-how-to-read-the-studio-behind-the-table.md) — Many casinos with live dealers share the same studio suppliers. See what the studio controls, what the casino controls and what to compare first.
