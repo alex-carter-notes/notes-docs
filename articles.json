@@ -28,5 +28,11 @@
   "title": "What an Hour at a Live Dealer Blackjack Table Costs: Rounds and Expected Loss",
   "description": "Work out the expected loss of an hour of live dealer blackjack from rounds per hour, bet size and house edge, plus the swings around that average.",
   "date": "2026-12-02"
+ },
+ {
+  "slug": "insurance-and-even-money-at-live-blackjack-the-arithmetic-behind-the-o",
+  "title": "Insurance and Even Money at Live Blackjack: The Arithmetic Behind the Offer",
+  "description": "When the dealer shows an ace, insurance is a separate bet with its own odds. The expected value of insurance and even money, worked out in dollars.",
+  "date": "2026-12-02"
  }
 ]
