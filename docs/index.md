@@ -2,6 +2,7 @@
 
 Short notes and practical guides.
 
+- [Aprire un conto di gioco su un sito ADM: documenti, verifica dell'identità e tempi da conoscere](aprire-un-conto-di-gioco-su-un-sito-adm-documenti-verifica-dell-identi.md) — Cosa serve per aprire un conto su un casinò con concessione ADM, come funziona la verifica dei documenti, perché i prelievi si bloccano e cosa confrontare tra un sito e l'altro.
 - [Bitcoin Blackjack Deposits: Fees, Confirmations and the Real Cost of a Small Bankroll](bitcoin-blackjack-deposits-fees-confirmations-and-the-real-cost-of-a-s.md) — How network fees, exchange spreads and confirmation times add up when you fund blackjack with Bitcoin, with simple arithmetic for small Canadian deposits.
 - [Les side bets du black jack : assurance, 21+3, Perfect Pairs et leur coût réel](les-side-bets-du-black-jack-assurance-21-3-perfect-pairs-et-leur-cout.md) — Assurance, 21+3, Perfect Pairs : comment fonctionnent les paris annexes du black jack, ce qu'ils paient et pourquoi leur coût dépasse celui du jeu de base.
 - [Licence ANJ ou licence étrangère : ce que cela change pour un joueur de blackjack](licence-anj-ou-licence-etrangere-ce-que-cela-change-pour-un-joueur-de.md) — Ce que l'ANJ autorise en France, ce que vaut une licence étrangère et comment vérifier un site avant de déposer de l'argent réel pour jouer.
