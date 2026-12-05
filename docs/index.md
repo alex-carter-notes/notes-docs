@@ -2,6 +2,7 @@
 
 Short notes and practical guides.
 
+- [Bitcoin Blackjack Deposits: Fees, Confirmations and the Real Cost of a Small Bankroll](bitcoin-blackjack-deposits-fees-confirmations-and-the-real-cost-of-a-s.md) — How network fees, exchange spreads and confirmation times add up when you fund blackjack with Bitcoin, with simple arithmetic for small Canadian deposits.
 - [Les side bets du black jack : assurance, 21+3, Perfect Pairs et leur coût réel](les-side-bets-du-black-jack-assurance-21-3-perfect-pairs-et-leur-cout.md) — Assurance, 21+3, Perfect Pairs : comment fonctionnent les paris annexes du black jack, ce qu'ils paient et pourquoi leur coût dépasse celui du jeu de base.
 - [Licence ANJ ou licence étrangère : ce que cela change pour un joueur de blackjack](licence-anj-ou-licence-etrangere-ce-que-cela-change-pour-un-joueur-de.md) — Ce que l'ANJ autorise en France, ce que vaut une licence étrangère et comment vérifier un site avant de déposer de l'argent réel pour jouer.
 - [Variance et bankroll au blackjack : combien de mises prévoir pour une session](variance-et-bankroll-au-blackjack-combien-de-mises-prevoir-pour-une-se.md) — Écart-type, espérance de perte et marge de sécurité : une méthode chiffrée pour dimensionner un budget de blackjack sans compter sur un résultat qui n'existe pas.

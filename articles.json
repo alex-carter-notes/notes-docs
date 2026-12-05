@@ -76,5 +76,11 @@
   "title": "Les side bets du black jack : assurance, 21+3, Perfect Pairs et leur coût réel",
   "description": "Assurance, 21+3, Perfect Pairs : comment fonctionnent les paris annexes du black jack, ce qu'ils paient et pourquoi leur coût dépasse celui du jeu de base.",
   "date": "2026-12-02"
+ },
+ {
+  "slug": "bitcoin-blackjack-deposits-fees-confirmations-and-the-real-cost-of-a-s",
+  "title": "Bitcoin Blackjack Deposits: Fees, Confirmations and the Real Cost of a Small Bankroll",
+  "description": "How network fees, exchange spreads and confirmation times add up when you fund blackjack with Bitcoin, with simple arithmetic for small Canadian deposits.",
+  "date": "2026-12-05"
  }
 ]
